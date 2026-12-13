@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ورقة عمل: التُّربة</title>
+<meta name="claude:search" content="ورقة عمل تفاعلية باللغة العربية عن التربة لطلاب الصف الثاني الابتدائي في مادة العلوم، تتضمن أسئلة إكمال وتوصيل وصواب وخطأ واختيار من متعدد وتصنيف، مع تحقق من الإجابات وعرض الدرجة.">
+<style>
+:root{--n:#2d2d83;--o:#e8833a;--g:#2f9e57;--r:#d64545;--soft:#f3f3fb;--line:#d6d6ea;color-scheme:light}
+:root{--soft:#f3f3fb;--line:#d6d6ea}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:#fff;font-family:Tahoma,"Segoe UI",sans-serif;color:#1f1f3a;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+.wrap{max-width:860px;margin:0 auto;background:#fff;min-height:100vh;box-shadow:0 0 30px #0001}
+.school{background:var(--n);color:#fff;text-align:center;padding:14px 22px}
+.school b{display:block;font-size:20px}
+.school span{font-size:14px;opacity:.9}
+.hero{padding:14px 22px 8px;display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.hero h1{margin:0;color:var(--n);font-size:28px;font-weight:800}
+.hero p{margin:4px 0 0;color:#777;font-size:14px}
+.fields{display:flex;flex-direction:column;gap:6px;font-size:15px}
+.fields input{font-family:inherit;font-size:15px;border:none;border-bottom:2px dotted #999;padding:4px;width:200px;outline:none;background:transparent;color:inherit}
+.tabs{display:flex;gap:8px;padding:10px 22px 0;position:sticky;top:env(safe-area-inset-top,0px);background:#fff;z-index:5;border-bottom:2px solid var(--n)}
+.tab{flex:1;font-family:inherit;font-size:15px;font-weight:800;border:none;background:var(--soft);color:var(--n);padding:11px 6px;border-radius:12px 12px 0 0;cursor:pointer}
+.tab.on{background:var(--n);color:#fff}
+.part{display:none;padding:16px 22px 30px}.part.on{display:block}
+.band{display:flex;justify-content:space-between;align-items:center;background:var(--n);color:#fff;border-radius:10px;padding:9px 14px;font-weight:800;margin-bottom:14px;flex-wrap:wrap;gap:6px}
+.q{border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:14px}
+.qh{display:flex;align-items:center;gap:9px;font-weight:800;color:var(--n);font-size:17px;margin-bottom:10px;flex-wrap:wrap}
+.qh i{font-style:normal;background:var(--o);color:#fff;border-radius:50%;min-width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center}
+.qh em{font-style:normal;margin-inline-start:auto;font-size:13px;color:#888;font-weight:600}
+.hint{font-size:13px;color:#777;margin:-4px 0 8px}
+.bank{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:12px;padding:8px;background:#fff7f0;border-radius:12px;color:#333}
+.bank span{font-weight:700;border:2px dashed var(--o);border-radius:20px;padding:3px 14px;font-size:15px}
+.line{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0;font-size:16.5px;line-height:2}
+select{font-family:inherit;font-size:15px;padding:5px 8px;border-radius:8px;border:1.5px solid var(--n);background:#fff;color:var(--n);font-weight:700}
+input[type=text],input[type=number]{font-family:inherit;font-size:16px;border:2px solid var(--n);border-radius:8px;padding:4px 8px;width:120px;text-align:center}
+textarea{width:100%;font-family:inherit;font-size:15px;border:1.5px solid var(--line);border-radius:10px;padding:8px;min-height:70px;resize:vertical;background:transparent;color:inherit}
+table{width:100%;border-collapse:collapse;font-size:15.5px}
+th,td{border:1.5px solid var(--line);padding:8px 10px;text-align:right;vertical-align:middle}
+th{background:var(--soft);color:var(--n)}
+.layers{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.layers svg{width:190px;flex:0 0 190px;border-radius:10px}
+.tf{display:flex;gap:6px;flex:0 0 auto}
+.tf button,.mc button,.chk{font-family:inherit;font-size:15px;font-weight:700;border:1.5px solid var(--line);background:transparent;color:inherit;border-radius:10px;padding:6px 14px;cursor:pointer}
+.tf button.sel,.mc button.sel{background:var(--n);color:#fff;border-color:var(--n)}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 10px;border:1.5px solid var(--line);border-radius:10px;margin-bottom:7px;font-size:15.5px;flex-wrap:wrap}
+.mc{margin-bottom:10px}.mc p{margin:4px 0 6px;font-weight:700;font-size:16px}
+.mc .opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.mc button{text-align:right}
+.check label{display:flex;gap:10px;align-items:center;padding:8px 10px;border:1.5px solid var(--line);border-radius:10px;margin-bottom:6px;font-size:16px;cursor:pointer}
+.check input{width:20px;height:20px;accent-color:var(--n)}
+.flow{display:flex;gap:8px;align-items:stretch;flex-wrap:wrap}
+.flow>div{flex:1;min-width:180px}
+.flow b{display:block;color:#2f7fb5;margin-bottom:4px}
+.flow .arr{flex:0 0 auto;align-self:center;color:#5aa9dc;font-size:22px;font-weight:800}
+.model{display:none;margin-top:8px;background:#e6f6ec;border-inline-start:4px solid var(--g);padding:8px 12px;border-radius:8px;font-size:15px;line-height:1.8;color:#1f1f3a}
+.model.show{display:block}
+.ghost{font-family:inherit;font-size:14px;font-weight:700;background:none;border:1.5px solid var(--g);color:var(--g);border-radius:8px;padding:5px 12px;cursor:pointer;margin-top:8px}
+.math{display:flex;align-items:center;gap:10px;justify-content:center;font-size:18px;font-weight:800;flex-wrap:wrap}
+.math span.c{border:2px solid var(--n);border-radius:8px;padding:4px 14px;background:var(--soft)}
+.bar{display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:6px}
+.btn{font-family:inherit;font-size:17px;font-weight:800;border:none;border-radius:12px;padding:11px 26px;cursor:pointer}
+.go{background:var(--g);color:#fff}.re{background:var(--soft);color:var(--n)}
+.score{display:none;text-align:center;font-size:19px;font-weight:800;color:var(--n);margin-top:12px;padding:12px;border-radius:12px;background:var(--soft)}
+.score.show{display:block}
+.ok{background:#e6f6ec!important;border-color:var(--g)!important;color:#1f6b3a}
+.no{background:#fdeaea!important;border-color:var(--r)!important;color:#9b2222}
+.footer{text-align:center;color:var(--g);font-weight:800;margin-top:18px}
+@media(max-width:560px){.tab{font-size:13px}.mc .opts{grid-template-columns:1fr}.flow{flex-direction:column}.flow .arr{transform:rotate(-90deg)}.hero h1{font-size:23px}.line{font-size:15.5px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="school"><b>مدرسة البحث للطفولة المبكرة</b><span>إعداد: المعلمة أمل المطيري</span></div>
+
+<div class="hero">
+  <div>
+    <h1>ورقة عمل: التُّربة</h1>
+    <p>العلوم · الدرس الأول · الصف الثاني الابتدائي</p>
+  </div>
+  <div class="fields">
+    <div>الاسم: <input id="nm" placeholder="اكتب اسمك هنا"></div>
+    <div>الصف: <input placeholder="......"> &nbsp; التاريخ: <input placeholder="......"></div>
+  </div>
+</div>
+
+<div class="tabs">
+  <button class="tab on" data-t="p1">الجزء الأول: ما التربة؟ وكيف تتكوّن؟</button>
+  <button class="tab" data-t="p2">الجزء الثاني: أنواعها وأهميتها</button>
+</div>
+
+<!-- PART 1 -->
+<section class="part on" id="p1">
+  <div class="band"><span>الجزء الأول: ما التربة؟ وكيف تتكوّن؟</span><span>الدرجة: ......... / ١٥</span></div>
+
+  <div class="q" id="p1q1">
+    <div class="qh"><i>١</i>أكمل الفراغ بالكلمة المناسبة من بنك الكلمات<em>٥ درجات</em></div>
+    <div class="bank"><span>الدُّبال</span><span>التَّجوية</span><span>المعادن</span><span>جذور</span><span>١٠٠٠</span></div>
+    <div class="line">١. التربة مخلوط من <select data-a="المعادن"><option value="">؟</option><option>الدُّبال</option><option>التَّجوية</option><option>المعادن</option><option>جذور</option><option>١٠٠٠</option></select> وفُتات الصخور.</div>
+    <div class="line">٢. بقايا النباتات والحيوانات المتحلِّلة في التربة تُسمّى <select data-a="الدُّبال"><option value="">؟</option><option>الدُّبال</option><option>التَّجوية</option><option>المعادن</option><option>جذور</option><option>١٠٠٠</option></select>.</div>
+    <div class="line">٣. يبدأ تكوُّن التربة بعمليات <select data-a="التَّجوية"><option value="">؟</option><option>الدُّبال</option><option>التَّجوية</option><option>المعادن</option><option>جذور</option><option>١٠٠٠</option></select> التي تكسِّر الصخور وتفتِّتها.</div>
+    <div class="line">٤. تعمل <select data-a="جذور"><option value="">؟</option><option>الدُّبال</option><option>التَّجوية</option><option>المعادن</option><option>جذور</option><option>١٠٠٠</option></select> النبات على تثبيت التربة في مكانها وتقليل تعريتها.</div>
+    <div class="line">٥. قد يستغرق تكوُّن ١ سم من التربة أكثر من <select data-a="١٠٠٠"><option value="">؟</option><option>الدُّبال</option><option>التَّجوية</option><option>المعادن</option><option>جذور</option><option>١٠٠٠</option></select> سنة.</div>
+  </div>
+
+  <div class="q" id="p1q2">
+    <div class="qh"><i>٢</i>أقرأ الشكل: أكتب رقم الطبقة المناسب أمام كلّ وصف<em>٣ درجات</em></div>
+    <div class="layers">
+      <svg viewBox="0 0 160 150" aria-label="طبقات التربة">
+        <rect width="160" height="14" fill="#6dbb4a"/><rect y="14" width="160" height="42" fill="#4a3324"/>
+        <rect y="56" width="160" height="46" fill="#9a7653"/><g fill="#cfc4b4"><circle cx="20" cy="72" r="5"/><circle cx="55" cy="86" r="6"/><circle cx="95" cy="70" r="4"/><circle cx="75" cy="95" r="3"/></g>
+        <rect y="102" width="160" height="48" fill="#d8d1c4"/><path d="M0 120 L160 114 M0 136 L160 140 M40 102 L46 150" stroke="#b5ab9b" stroke-width="1.5"/>
+        <g font-family="inherit" font-weight="800" font-size="15" text-anchor="middle"><circle cx="138" cy="35" r="11" fill="#fff"/><text x="138" y="40" fill="#2d2d83">١</text><circle cx="138" cy="79" r="11" fill="#fff"/><text x="138" y="84" fill="#2d2d83">٢</text><circle cx="138" cy="126" r="11" fill="#fff"/><text x="138" y="131" fill="#2d2d83">٣</text></g>
+      </svg>
+      <div style="flex:1;min-width:260px">
+        <table>
+          <tr><th>الوصف</th><th style="width:110px">رقم الطبقة</th></tr>
+          <tr><td>الطبقةُ الصخرية، وتقع في الأسفل.</td><td><select data-a="٣"><option value="">؟</option><option>١</option><option>٢</option><option>٣</option></select></td></tr>
+          <tr><td>الطبقةُ السطحية، لونها داكن وتحتوي على معظم المعادن والدُّبال.</td><td><select data-a="١"><option value="">؟</option><option>١</option><option>٢</option><option>٣</option></select></td></tr>
+          <tr><td>الطبقةُ تحت السطحية، لونها أفتح وفيها كميات أقل من الدُّبال.</td><td><select data-a="٢"><option value="">؟</option><option>١</option><option>٢</option><option>٣</option></select></td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="q" id="p1q3">
+    <div class="qh"><i>٣</i>أضع علامة (✓) أمام العبارة الصحيحة وعلامة (✗) أمام الخاطئة<em>٤ درجات</em></div>
+    <div class="row" data-tf="1"><span>ديدان الأرض والنمل تُفتِّت التربة، فتسمح بدخول الهواء والماء.</span><div class="tf"><button data-v="1">✓</button><button data-v="0">✗</button></div></div>
+    <div class="row" data-tf="0"><span>نستطيع أن نرى بأعيننا معظم المخلوقات الحية التي تعيش في التربة.</span><div class="tf"><button data-v="1">✓</button><button data-v="0">✗</button></div></div>
+    <div class="row" data-tf="1"><span>تحصل جذور النبات على الماء والأملاح المعدنية من التربة.</span><div class="tf"><button data-v="1">✓</button><button data-v="0">✗</button></div></div>
+    <div class="row" data-tf="0"><span>تتكوّن التربة في وقت قصير لا يتجاوز بضع سنوات.</span><div class="tf"><button data-v="1">✓</button><button data-v="0">✗</button></div></div>
+  </div>
+
+  <div class="q" id="p1q4">
+    <div class="qh"><i>٤</i>أختار الإجابة الصحيحة بوضع دائرة حول الحرف<em>٣ درجات</em></div>
+    <div class="mc" data-a="1"><p>(أ) ما أهمية الحيوانات للتربة؟</p><div class="opts"><button>أ- تُقلِّل كمية الدُّبال فيها.</button><button>ب- تُفتِّت التربة فيدخلها الهواء والماء.</button></div></div>
+    <div class="mc" data-a="1"><p>(ب) مِمَّ تتكوّن التربة؟</p><div class="opts"><button>أ- معادن وفُتات صخور ودُبال وماء وهواء.</button><button>ب- ماء وهواء فقط.</button></div></div>
+    <div class="mc" data-a="1"><p>(ج) أيُّ أداة أستعملها لأتفحّص حُبيبات التربة عن قُرب؟</p><div class="opts"><button>أ- المسطرة.</button><button>ب- العدسة المكبِّرة.</button></div></div>
+  </div>
+
+  <div class="bar"><button class="btn go" data-check="p1">تحقّق من إجاباتي ✓</button><button class="btn re" data-reset="p1">ابدأ من جديد</button></div>
+  <div class="score" id="s-p1"></div>
+</section>
+
+<!-- PART 2 -->
+<section class="part" id="p2">
+  <div class="band"><span>الجزء الثاني: أنواع التربة وأهميتها</span><span>الدرجة: ......... / ١٥</span></div>
+
+  <div class="q" id="p2q1">
+    <div class="qh"><i>١</i>أُصنِّف: أكتب نوع التربة المناسب لكلّ وصف<em>٤ درجات</em></div>
+    <div class="bank"><span>رمليّة</span><span>غرينيّة</span><span>طينيّة</span><span>طَفْليّة</span></div>
+    <table>
+      <tr><th>الوصف</th><th style="width:150px">نوع التربة</th></tr>
+      <tr><td>حُبيباتها صغيرة تُسمّى رملًا، وتحتفظ بالقليل من الماء.</td><td><select data-a="رمليّة"><option value="">؟</option><option>رمليّة</option><option>غرينيّة</option><option>طينيّة</option><option>طَفْليّة</option></select></td></tr>
+      <tr><td>حُبيباتها أصغر من الرمل، وأكبر من حُبيبات الطين.</td><td><select data-a="غرينيّة"><option value="">؟</option><option>رمليّة</option><option>غرينيّة</option><option>طينيّة</option><option>طَفْليّة</option></select></td></tr>
+      <tr><td>حُبيباتها أصغر الحُبيبات، وتحتفظ بالكثير من الماء.</td><td><select data-a="طينيّة"><option value="">؟</option><option>رمليّة</option><option>غرينيّة</option><option>طينيّة</option><option>طَفْليّة</option></select></td></tr>
+      <tr><td>مزيج من الأنواع الثلاثة، ليست رطبة جدًّا ولا جافة جدًّا، فتنمو فيها النباتات جيدًا.</td><td><select data-a="طَفْليّة"><option value="">؟</option><option>رمليّة</option><option>غرينيّة</option><option>طينيّة</option><option>طَفْليّة</option></select></td></tr>
+    </table>
+  </div>
+
+  <div class="q" id="p2q2">
+    <div class="qh"><i>٢</i>أصِل لون التربة بسببه<em>٣ درجات</em></div>
+    <table>
+      <tr><th>لون التربة</th><th>السبب</th></tr>
+      <tr><td>بُنّي غامق أو أسود</td><td><select data-a="غنيّة بالدُّبال"><option value="">؟</option><option>أصلها صخور جيرية</option><option>غنيّة بالدُّبال</option><option>فيها نسبة عالية من الحديد</option></select></td></tr>
+      <tr><td>أحمر</td><td><select data-a="فيها نسبة عالية من الحديد"><option value="">؟</option><option>أصلها صخور جيرية</option><option>غنيّة بالدُّبال</option><option>فيها نسبة عالية من الحديد</option></select></td></tr>
+      <tr><td>أبيض</td><td><select data-a="أصلها صخور جيرية"><option value="">؟</option><option>أصلها صخور جيرية</option><option>غنيّة بالدُّبال</option><option>فيها نسبة عالية من الحديد</option></select></td></tr>
+    </table>
+  </div>
+
+  <div class="q" id="p2q3">
+    <div class="qh"><i>٣</i>أضع علامة (✓) أمام ما نحصل عليه بفضل التربة (اختر ٣ إجابات)<em>٣ درجات</em></div>
+    <div class="check">
+      <label data-a="1"><input type="checkbox"> القطن لصُنع الملابس</label>
+      <label data-a="1"><input type="checkbox"> الخشب لبناء البيوت والأثاث</label>
+      <label data-a="1"><input type="checkbox"> الأعشاب لصناعة الأدوية</label>
+      <label data-a="0"><input type="checkbox"> ضوء الشمس</label>
+    </div>
+  </div>
+
+  <div class="q" id="p2q4">
+    <div class="qh"><i>٤</i>التفكير الناقد: ينمو نبات الصبّار جيدًا في البيئة الصحراوية. ما نوع التربة المناسب لنموِّه؟ ولماذا؟<em>درجة</em></div>
+    <textarea placeholder="اكتب إجابتك…"></textarea>
+    <button class="ghost" data-m>أظهر إجابة نموذجية</button>
+    <div class="model">التربة <b>الرملية</b>؛ لأنها تحتفظ بالقليل من الماء، والصبّار نبات يتحمّل الجفاف ولا يحتاج إلى ماء كثير.</div>
+  </div>
+
+  <div class="q" id="p2q5">
+    <div class="qh"><i>٥</i>مشكلة وحل: كيف يحافظ الإنسان على سلامة التربة ويمنع تعريتها؟<em>درجتان</em></div>
+    <div class="flow">
+      <div><b>المشكلة:</b><textarea></textarea></div><span class="arr">←</span>
+      <div><b>الخطوات نحو الحل:</b><textarea></textarea></div><span class="arr">←</span>
+      <div><b>الحل:</b><textarea></textarea></div>
+    </div>
+    <button class="ghost" data-m>أظهر إجابة نموذجية</button>
+    <div class="model"><b>المشكلة:</b> تعرية التربة وفقدان خصوبتها.<br><b>الخطوات:</b> زراعة النباتات لتثبيت التربة بجذورها، والمحافظة على نظافتها، وإضافة الأسمدة والدُّبال إليها.<br><b>الحل:</b> تبقى التربة سليمة وخصبة وتستفيد منها النباتات.</div>
+  </div>
+
+  <div class="q" id="p2q6">
+    <div class="qh"><i>٦</i>العلوم والرياضيات: أحلّ المسألة<em>درجتان</em></div>
+    <p style="font-size:16px;margin:0 0 10px">إذا كان تشكُّل ١ سم من التربة يحتاج إلى ١٠٠٠ سنة، فكم سنة يحتاج تشكُّل ٥ سم من التربة؟</p>
+    <div class="math"><span class="c">٥ سم</span>×<span class="c">١٠٠٠ سنة</span>=<input id="mth" type="number" inputmode="numeric" placeholder="؟"> سنة</div>
+  </div>
+
+  <div class="bar"><button class="btn go" data-check="p2">تحقّق من إجاباتي ✓</button><button class="btn re" data-reset="p2">ابدأ من جديد</button></div>
+  <div class="score" id="s-p2"></div>
+  <p class="footer">التُّربة مَورد طبيعي ثمين... نُحافظ عليها</p>
+</section>
+
+</div>
+
+<script>
+(function(){
+  var $=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s));};
+  var AR=['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
+
+  $('.tab').forEach(function(t){t.onclick=function(){
+    $('.tab').forEach(function(x){x.classList.toggle('on',x===t);});
+    $('.part').forEach(function(p){p.classList.toggle('on',p.id===t.getAttribute('data-t'));});
+    window.scrollTo({top:0,behavior:'smooth'});
+  };});
+
+  $('.tf').forEach(function(g){$('button',g).forEach(function(b){b.onclick=function(){
+    $('button',g).forEach(function(x){x.classList.toggle('sel',x===b);});
+    g.parentElement.classList.remove('ok','no');
+  };});});
+
+  $('.mc').forEach(function(g){$('button',g).forEach(function(b){b.onclick=function(){
+    $('button',g).forEach(function(x){x.classList.toggle('sel',x===b);x.classList.remove('ok','no');});
+  };});});
+
+  $('[data-m]').forEach(function(b){b.onclick=function(){
+    var m=b.nextElementSibling; m.classList.toggle('show');
+    b.textContent=m.classList.contains('show')?'إخفاء الإجابة النموذجية':'أظهر إجابة نموذجية';
+  };});
+
+  function mark(el,ok){el.classList.remove('ok','no');el.classList.add(ok?'ok':'no');return ok?1:0;}
+
+  function toNum(v){
+    return Number(String(v).replace(/[٠-٩]/g,function(d){return String(AR.indexOf(d));}).replace(/[^\d]/g,''));
+  }
+
+  function finish(id,p,s,t){
+    var nm=document.getElementById('nm').value.trim();
+    var pct=s/t;
+    var msg=pct===1?'ممتاز! إجاباتك كلها صحيحة 🌟':pct>=0.7?'أحسنت! راجع الإجابات الحمراء 👍':'حاول مرة أخرى، وارجع إلى كتابك 📖';
+    var sc=document.getElementById('s-'+id);
+    sc.innerHTML=(nm?nm+'، ':'')+'نتيجتك: '+s+' من '+t+'<br><span style="font-size:16px">'+msg+'</span>';
+    sc.classList.add('show');
+    sc.scrollIntoView({behavior:'smooth',block:'center'});
+  }
+
+  function checkPart(id){
+    var p=document.getElementById(id), s=0, t=0;
+
+    // Fill-in and matching selects
+    $('select',p).forEach(function(x){
+      if(!x.hasAttribute('data-a')) return;
+      t++; s+=mark(x, x.value===x.getAttribute('data-a'));
+    });
+
+    // True / false rows
+    $('[data-tf]',p).forEach(function(r){
+      t++; var b=r.querySelector('.sel'); s+=mark(r, !!b && b.getAttribute('data-v')===r.getAttribute('data-tf'));
+    });
+
+    // Multiple choice
+    $('.mc',p).forEach(function(m){
+      t++;
+      var bs=$('button',m), sel=-1;
+      bs.forEach(function(b,i){ if(b.classList.contains('sel')) sel=i; });
+      var correct=Number(m.getAttribute('data-a'));
+      bs.forEach(function(b){b.classList.remove('ok','no');});
+      bs[correct].classList.add('ok');
+      if(sel>-1 && sel!==correct) bs[sel].classList.add('no');
+      if(sel===correct) s++;
+    });
+
+    // Checkboxes: must check exactly the three correct options
+    var labels=$('.check label',p);
+    t+=3; var got=0;
+    labels.forEach(function(l){
+      var c=l.querySelector('input').checked, ok=c===(l.getAttribute('data-a')==='1');
+      mark(l,ok); if(ok && c) got++;
+    });
+    s+=got;
+
+    // Math
+    var mi=document.getElementById('mth');
+    if(mi){ t+=2; var ok=toNum(mi.value)===5000; mark(mi,ok); if(ok) s+=2; }
+
+    finish(id,p,s,t);
+  }
+
+  $('[data-check]').forEach(function(b){b.onclick=function(){checkPart(b.getAttribute('data-check'));};});
+
+  function resetPart(id){
+    var p=document.getElementById(id);
+    $('select',p).forEach(function(x){x.value='';x.classList.remove('ok','no');});
+    $('input[type=checkbox]',p).forEach(function(x){x.checked=false;});
+    $('input[type=number]',p).forEach(function(x){x.value='';x.classList.remove('ok','no');});
+    $('textarea',p).forEach(function(x){x.value='';});
+    $('.sel',p).forEach(function(x){x.classList.remove('sel');});
+    $('.ok,.no',p).forEach(function(x){x.classList.remove('ok','no');});
+    $('.model',p).forEach(function(x){x.classList.remove('show');});
+    $('[data-m]',p).forEach(function(b){b.textContent='أظهر إجابة نموذجية';});
+    document.getElementById('s-'+id).classList.remove('show');
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+  $('[data-reset]').forEach(function(b){b.onclick=function(){resetPart(b.getAttribute('data-reset'));};});
+})();
+</script>
+</body>
+</html>
